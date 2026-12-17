@@ -1,0 +1,11 @@
+[project]
+name = "learning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "henri", email = "henry.gelender@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = []
+
