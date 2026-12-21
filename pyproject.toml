@@ -7,5 +7,13 @@ authors = [
     { name = "henri", email = "henry.gelender@gmail.com" }
 ]
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "numpy>=1.26",
+    "torch>=2.16.0",
+]
 
+[dependency-groups]
+notebooks = [
+    "ipykernel>=6.29",
+    "matplotlib>=3.8",
+]
